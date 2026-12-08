@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matheus Farias | Eletricista e Automação em Ipiaú-BA</title>
+<meta name="description" content="Instalações elétricas, manutenção, automação, iluminação e segurança para casa e negócio em Ipiaú-BA e região. Peça seu orçamento sem compromisso pelo WhatsApp.">
+<meta name="theme-color" content="#0e1116">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Electrician","name":"Matheus Farias Eletricista & Automação","areaServed":"Ipiaú, BA","telephone":"+55 73 98174-9242","sameAs":["https://www.instagram.com/mf.eletricaeautomacao_"]}</script>
+<style>
+:root{--bg:#0e1116;--panel:#171b22;--panel2:#1e242d;--line:#2b323d;--gold:#f5b81c;--gold-d:#c98f00;--text:#f2efe8;--muted:#a7adb7;--on-gold:#15130a;--wa:#25d366;
+--display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--body:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--text);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.02;letter-spacing:.005em}
+h2{font-size:clamp(2.1rem,5vw,3.3rem);margin-bottom:14px}
+.lead{color:var(--muted);max-width:56ch}
+section{padding:84px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:var(--on-gold);font:700 1.05rem var(--body);text-decoration:none;padding:15px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:#ffc93d;transform:translateY(-2px)}
+.btn svg{width:22px;height:22px;fill:currentColor}
+.btn.ghost{background:transparent;color:var(--text);border:2px solid var(--line)}
+.btn.ghost:hover{border-color:var(--gold);background:transparent}
+
+header{position:sticky;top:0;z-index:20;background:rgba(14,17,22,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:800 1.35rem var(--display)}
+.brand img{width:42px;height:42px}
+.brand small{display:block;font:500 .78rem var(--body);color:var(--muted);margin-top:-2px}
+.bar .btn{padding:10px 20px;font-size:.95rem}
+
+.hero{padding:64px 0 88px;background:radial-gradient(900px 480px at 85% 0,rgba(245,184,28,.13),transparent 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(3rem,7.4vw,5.6rem);margin-bottom:22px}
+.hero p{font-size:1.2rem;color:var(--muted);max-width:46ch;margin-bottom:32px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.proof{margin-top:30px;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--muted);font-size:.95rem}
+.proof span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:9px}
+.shot{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.shot img{width:100%;aspect-ratio:4/4.6;object-fit:cover}
+.shot figcaption{position:absolute;left:14px;bottom:14px;right:14px;background:rgba(14,17,22,.86);padding:10px 14px;border-radius:10px;font-size:.9rem;border-left:4px solid var(--gold)}
+
+/* quadro de serviços */
+.services{background:var(--panel);border-block:1px solid var(--line)}
+.board{margin-top:38px;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:stretch}
+.rail{background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:26px 18px 18px;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;align-content:center}
+.brk{background:none;border:0;color:var(--muted);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:12px;font:600 .82rem var(--body);padding:4px 0}
+.body{position:relative;width:min(58px,100%);height:112px;background:#e9e6df;border-radius:7px;box-shadow:inset 0 -6px 0 rgba(0,0,0,.12),0 6px 14px rgba(0,0,0,.35)}
+.body::before{content:"";position:absolute;inset:10px 10px;background:#2a3140;border-radius:4px}
+.lever{position:absolute;left:50%;width:26px;height:46px;margin-left:-13px;border-radius:4px;background:#4a566e;top:14px;transition:top .22s cubic-bezier(.5,1.6,.5,1),background .2s}
+.led{position:absolute;top:-1px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#555}
+.brk[aria-pressed=true]{color:var(--text)}
+.brk[aria-pressed=true] .lever{top:52px;background:var(--gold)}
+.brk[aria-pressed=true] .led{background:var(--gold);box-shadow:0 0 10px 3px rgba(245,184,28,.8)}
+.out{display:flex;flex-direction:column;justify-content:center;gap:16px;min-height:250px}
+.out h3{font-size:2.3rem;color:var(--gold)}
+.out p{color:var(--muted);font-size:1.08rem}
+.out .btn{align-self:flex-start;margin-top:6px}
+
+/* trabalhos */
+.work{margin-top:38px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.work figure{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.work img{width:100%;height:100%;min-height:340px;object-fit:cover;transition:transform .5s}
+.work figure:hover img{transform:scale(1.04)}
+.work figcaption{position:absolute;inset:auto 0 0 0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(8,10,13,.92));font-weight:500;font-size:.95rem}
+.note{margin-top:18px;color:var(--muted);font-size:.95rem}
+.note a{color:var(--gold)}
+
+/* diferenciais e passos */
+.why{background:var(--panel);border-block:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:36px}
+.cols div{padding:6px 24px;border-left:1px solid var(--line)}
+.cols div:first-child{border-left:0;padding-left:0}
+.cols h3{font-size:1.55rem;margin-bottom:8px}
+.cols p{color:var(--muted);font-size:1rem}
+.steps{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--on-gold);font:800 1.4rem var(--display);margin-bottom:14px}
+.steps h3{font-size:1.6rem;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:1rem}
+
+/* orçamento */
+.quote{background:linear-gradient(180deg,var(--panel),var(--bg))}
+.quote .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+form{background:var(--panel2);border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
+input,select,textarea{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:13px 14px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+form .btn{justify-content:center;width:100%}
+.hint{font-size:.88rem;color:var(--muted);text-align:center}
+
+footer{padding:36px 0 96px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 36px;justify-content:space-between;align-items:center}
+footer a{color:var(--text)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.fab svg{width:32px;height:32px;fill:#fff}
+
+@media(max-width:900px){
+ section{padding:60px 0}
+ .hero .wrap,.board,.quote .wrap{grid-template-columns:1fr}
+ .hero .wrap{gap:36px}
+ .work{grid-template-columns:1fr}
+ .work img{min-height:260px;max-height:380px}
+ .cols{grid-template-columns:1fr 1fr;gap:26px 0}
+ .cols div:nth-child(3){border-left:0;padding-left:0}
+ .steps{grid-template-columns:1fr}
+ .brand small{display:none}
+}
+@media(max-width:480px){.cols{grid-template-columns:1fr}.cols div{border-left:0;padding-left:0}.bar .btn span{display:none}.rail{padding-inline:8px}.brk{font-size:.72rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#topo" aria-label="Matheus Farias, início"><img src="assets/logo.png" alt=""><span>Matheus Farias<small>Eletricista e automação</small></span></a>
+  <a class="btn wa" href="#" data-msg="Olá, Matheus! Vi seu site e gostaria de um orçamento."><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 4h20a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H14l-7 5v-5H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3zm4 6v2h12v-2zm0 5v2h8v-2z"/></svg><span>Chamar no WhatsApp</span></a>
+ </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Elétrica e automação para sua casa ou negócio, feita com segurança.</h1>
+   <p>Instalação, manutenção e projetos em Ipiaú e região. Conte o que você precisa e receba seu orçamento sem compromisso.</p>
+   <div class="cta">
+    <a class="btn wa" href="#" data-msg="Olá, Matheus! Gostaria de pedir um orçamento sem compromisso."><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#"/></svg>Pedir orçamento no WhatsApp</a>
+    <a class="btn ghost" href="#servicos">Ver serviços</a>
+   </div>
+   <div class="proof"><span>Residencial e comercial</span><span>Ipiaú-BA e região</span><span>Atendimento personalizado</span></div>
+  </div>
+  <figure class="shot">
+   <img src="assets/quadro-distribuicao.jpg" alt="Quadro de distribuição elétrico residencial montado com disjuntores identificados e fiação organizada">
+   <figcaption>Montagem de quadro de distribuição residencial, com cabos organizados e identificados.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="services" id="servicos">
+ <div class="wrap">
+  <h2>Ligue o serviço que você precisa</h2>
+  <p class="lead">Toque em um disjuntor do quadro para ver o que está incluso em cada serviço.</p>
+  <div class="board">
+   <div class="rail" role="group" aria-label="Serviços">
+    <button class="brk" aria-pressed="true" data-i="0"><span class="body"><i class="led"></i><i class="lever"></i></span>Instalações</button>
+    <button class="brk" aria-pressed="false" data-i="1"><span class="body"><i class="led"></i><i class="lever"></i></span>Manutenção</button>
+    <button class="brk" aria-pressed="false" data-i="2"><span class="body"><i class="led"></i><i class="lever"></i></span>Automação</button>
+    <button class="brk" aria-pressed="false" data-i="3"><span class="body"><i class="led"></i><i class="lever"></i></span>Iluminação</button>
+    <button class="brk" aria-pressed="false" data-i="4"><span class="body"><i class="led"></i><i class="lever"></i></span>Segurança</button>
+   </div>
+   <div class="out" aria-live="polite">
+    <h3 id="s-t"></h3>
+    <p id="s-d"></p>
+    <a class="btn wa" id="s-b" href="#" data-msg="">Pedir orçamento deste serviço</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="trabalhos">
+ <div class="wrap">
+  <h2>Serviços que já foram entregues</h2>
+  <p class="lead">Registros reais de trabalhos feitos pelo Matheus, publicados no Instagram.</p>
+  <div class="work">
+   <figure><img src="assets/portao-eletronico.jpg" alt="Central de portão eletrônico em manutenção, com placa de comando exposta" loading="lazy"><figcaption>Manutenção na central do portão eletrônico</figcaption></figure>
+   <figure><img src="assets/padrao-entrada.jpg" alt="Padrão de entrada de energia com cabos identificados e disjuntor instalado" loading="lazy"><figcaption>Padrão de entrada de energia</figcaption></figure>
+   <figure><img src="assets/quadro-distribuicao.jpg" alt="Quadro de distribuição residencial com disjuntores" loading="lazy"><figcaption>Quadro de distribuição residencial</figcaption></figure>
+  </div>
+  <p class="note">Veja mais trabalhos no Instagram <a href="https://www.instagram.com/mf.eletricaeautomacao_" target="_blank" rel="noopener">@mf.eletricaeautomacao_</a></p>
+ </div>
+</section>
+
+<section class="why">
+ <div class="wrap">
+  <h2>Por que chamar o Matheus</h2>
+  <div class="cols">
+   <div><h3>Serviço com segurança</h3><p>Cada instalação é pensada para proteger sua casa e quem vive nela.</p></div>
+   <div><h3>Atendimento personalizado</h3><p>Você explica a situação e o serviço é planejado para o seu caso.</p></div>
+   <div><h3>Agilidade no serviço</h3><p>Resposta rápida no WhatsApp e execução sem enrolação.</p></div>
+   <div><h3>Compromisso com o resultado</h3><p>O trabalho só termina quando está funcionando e organizado.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>Como pedir seu orçamento</h2>
+  <ol class="steps">
+   <li><h3>Chame no WhatsApp</h3><p>Conte o que precisa. Se puder, mande uma foto do local.</p></li>
+   <li><h3>Receba o orçamento</h3><p>Você sabe o valor e o que está incluso antes de decidir.</p></li>
+   <li><h3>Serviço feito</h3><p>Execução com acabamento limpo e tudo testado na entrega.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="quote" id="orcamento">
+ <div class="wrap">
+  <div>
+   <h2>Peça seu orçamento sem compromisso</h2>
+   <p class="lead">Preencha os campos e a conversa já abre no WhatsApp com tudo preenchido. É só enviar.</p>
+  </div>
+  <form id="f">
+   <label>Seu nome<input id="n" required autocomplete="name" placeholder="Como posso te chamar?"></label>
+   <label>Serviço
+    <select id="sv"><option>Instalações elétricas</option><option>Manutenção preventiva ou corretiva</option><option>Automação residencial ou comercial</option><option>Projeto e iluminação</option><option>Segurança eletrônica</option><option>Outro serviço</option></select>
+   </label>
+   <label>Cidade ou bairro<input id="c" placeholder="Ex.: Ipiaú"></label>
+   <label>O que você precisa?<textarea id="m" placeholder="Descreva em poucas palavras (opcional)"></textarea></label>
+   <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+   <p class="hint">Você será levado ao WhatsApp para confirmar o envio.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><strong>Matheus Farias</strong> | Eletricista e Automação Residencial<br>Ipiaú-BA e região</div>
+  <div><a href="https://www.instagram.com/mf.eletricaeautomacao_" target="_blank" rel="noopener">Instagram</a> &nbsp; <a class="wa" href="#" data-msg="Olá, Matheus!">WhatsApp 73 98174-9242</a></div>
+ </div>
+</footer>
+
+<a class="fab wa" href="#" data-msg="Olá, Matheus! Gostaria de um orçamento." aria-label="Chamar no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 4h20a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H14l-7 5v-5H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3zm4 6v2h12v-2zm0 5v2h8v-2z"/></svg></a>
+
+<script>
+const NUM="5573981749242";
+const wa=t=>"https://wa.me/"+NUM+"?text="+encodeURIComponent(t);
+document.querySelectorAll("a.wa").forEach(a=>{a.href=wa(a.dataset.msg||"Olá, Matheus!");a.target="_blank";a.rel="noopener"});
+// o botão do hero herda o ícone do botão do topo
+const ic=document.querySelector(".bar .btn svg").innerHTML;
+document.querySelectorAll(".cta .btn svg").forEach(s=>s.innerHTML=ic);
+
+const S=[
+["Instalações elétricas","Instalações residenciais e comerciais completas: quadro de distribuição, pontos de tomada e iluminação e padrão de entrada de energia, com fiação organizada e identificada."],
+["Manutenção","Manutenção preventiva e corretiva: verificação dos componentes elétricos, troca de peças danificadas e ajustes periódicos para evitar falhas. Inclui a central do portão eletrônico."],
+["Automação","Automação residencial e comercial: portões eletrônicos, iluminação e dispositivos inteligentes funcionando juntos, para mais praticidade no dia a dia."],
+["Projetos e iluminação","Projeto e instalação da iluminação do ambiente, com planejamento de pontos e circuitos para mais conforto e praticidade."],
+["Segurança","Segurança eletrônica para casa e negócio, como sistemas de monitoramento por câmeras, instalados com qualidade."]];
+const btns=[...document.querySelectorAll(".brk")],T=document.getElementById("s-t"),D=document.getElementById("s-d"),B=document.getElementById("s-b");
+function show(i){
+ btns.forEach((b,k)=>b.setAttribute("aria-pressed",k==i));
+ T.textContent=S[i][0];D.textContent=S[i][1];
+ B.href=wa("Olá, Matheus! Gostaria de um orçamento de "+S[i][0].toLowerCase()+".");
+}
+btns.forEach(b=>b.addEventListener("click",()=>show(+b.dataset.i)));
+show(0);
+
+document.getElementById("f").addEventListener("submit",e=>{
+ e.preventDefault();
+ const g=id=>document.getElementById(id).value.trim();
+ let t="Olá, Matheus! Meu nome é "+g("n")+". Gostaria de um orçamento de: "+g("sv")+".";
+ if(g("c"))t+=" Local: "+g("c")+".";
+ if(g("m"))t+=" Detalhes: "+g("m");
+ window.open(wa(t),"_blank","noopener");
+});
+</script>
+</body>
+</html>
